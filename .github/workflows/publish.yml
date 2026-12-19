@@ -38,7 +38,7 @@ jobs:
       - name: Build
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
       - name: Upload pages artifact
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
       - name: Deploy to GitHub Pages
         id: deploy
         uses: actions/deploy-pages@v5.0.1
